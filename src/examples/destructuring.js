@@ -1,13 +1,4 @@
-const name = {
-    first: "Max",
-    last: "Mustermann"
-}
-
-const person = {
-    name: name,
-    age: 32,
-    height: 185
-}
+import exports, { person, name } from "./modules.js"
 
 console.log(person.name.last)
 
@@ -26,3 +17,7 @@ function printAge({ age }) {
 }
 
 printAge(person)
+
+console.log(person)
+
+console.log("Exports contains everything:", exports)

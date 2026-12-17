@@ -1,10 +1,12 @@
+import Card from "./Card"
+
 export function PersonView({ person }) {
     return (
-        <>
+        <Card>
             <NameTitle name={person.name} />
             <AgeParagraph age={person.age} />
             <HeightParagraph height={person.height} />
-        </>
+        </Card>
     )
 }
 

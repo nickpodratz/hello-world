@@ -12,8 +12,11 @@ export function PersonView({ person }) {
 }
 
 function NameTitle({ name }){
+    const styles = {
+        fontStyle: "italic"
+    }
     const fullName = `${name.first} ${name.last}`
-    return <h1 className={styles.title}>{fullName}</h1>
+    return <h1 style={styles}>{fullName}</h1>
 }
 
 function AgeParagraph({ age }) {

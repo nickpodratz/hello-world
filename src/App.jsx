@@ -5,6 +5,7 @@ import { PersonView } from "./ProfileView/PersonView"
 import Image from "./Image"
 import ProfileImage from "./ProfileImage"
 import userProfile from "./assets/profile-image.jpg"
+import GridExample from "./GridExample"
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <Hello name={person.name} age={person.age} />
       <Hello name={{last: "Zimmermann"}} age={90} />
       <PersonView person={person} />
+      <GridExample />
     </div>
   )
 }

@@ -1,5 +1,5 @@
-export default function Image({ src }) {
+export default function Image({ src, className = "" }) {
     return (
-        <img src={src} width={300} height={300} />
+        <img src={src} className={`h-75 ${className}`} />
     )
 }

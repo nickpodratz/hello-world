@@ -11,15 +11,12 @@ export function PersonView({ person }) {
 }
 
 function NameTitle({ name }){
-    const styles = {
-        fontStyle: "italic"
-    }
     const fullName = `${name.first} ${name.last}`
-    return <h1 style={styles}>{fullName}</h1>
+    return <h1 className="text-2xl pb-4 pt-2">{fullName}</h1>
 }
 
 function AgeParagraph({ age }) {
-    return <p className="font-bold bg-amber-300 hover:bg-red-200">The person is {age} years old.</p>
+    return <p className="pb-0.5">The person is {age} years old.</p>
 }
 
 function HeightParagraph({ height }) {

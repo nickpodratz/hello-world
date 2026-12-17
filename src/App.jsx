@@ -9,8 +9,8 @@ import userProfile from "./assets/profile-image.jpg"
 function App() {
   return (
     <div>
-      <h1 className="title">Hello, Syntax!</h1>
-      <p>This is our first paragraph.</p>
+      <h1 className="text-4xl mt-4 pb-4">Hello, Syntax!</h1>
+      <p className="pb-2">This is our first paragraph.</p>
       <Image src={react} />
       <ProfileImage src={userProfile} />
       <hr />

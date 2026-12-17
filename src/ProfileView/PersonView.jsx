@@ -19,7 +19,7 @@ function NameTitle({ name }){
 }
 
 function AgeParagraph({ age }) {
-    return <p>The person is {age} years old.</p>
+    return <p className="font-bold bg-amber-300 hover:bg-red-200">The person is {age} years old.</p>
 }
 
 function HeightParagraph({ height }) {

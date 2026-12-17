@@ -1,5 +1,5 @@
 import Card from "../Card"
-import "./ProfileView.css"
+import styles from "./ProfileView.module.css"
 
 export function PersonView({ person }) {
     return (
@@ -13,7 +13,7 @@ export function PersonView({ person }) {
 
 function NameTitle({ name }){
     const fullName = `${name.first} ${name.last}`
-    return <h1 className="title">{fullName}</h1>
+    return <h1 className={styles.title}>{fullName}</h1>
 }
 
 function AgeParagraph({ age }) {

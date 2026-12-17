@@ -1,7 +1,7 @@
 import react from "./assets/react.svg"
 import { Hello } from "./Hello"
 import { person } from "./examples/modules"
-import { PersonView } from "./PersonView"
+import { PersonView } from "./ProfileView/PersonView"
 import Image from "./Image"
 import ProfileImage from "./ProfileImage"
 import userProfile from "./assets/profile-image.jpg"
@@ -9,7 +9,7 @@ import userProfile from "./assets/profile-image.jpg"
 function App() {
   return (
     <div>
-      <h1>Hello, Syntax!</h1>
+      <h1 className="title">Hello, Syntax!</h1>
       <p>This is our first paragraph.</p>
       <Image src={react} />
       <ProfileImage src={userProfile} />

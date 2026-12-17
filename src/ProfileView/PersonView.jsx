@@ -1,5 +1,4 @@
 import Card from "../Card"
-import styles from "./ProfileView.module.css"
 
 export function PersonView({ person }) {
     return (
